@@ -14,6 +14,7 @@ You should see -2 as the starting transpose in the app. You may spawn a monitor 
 
 **It only presses keys for you and can't track whats your playing/actual transpose!**
 
+Remember, you must have the window you are playing in, in focus, in order to transpose by using keybinds.
 
 ![Endlessly_Modulating_Canon](https://github.com/Albacusphetical/multi-transpose/assets/137510000/b0ad2e61-a3de-4051-8dd1-fac6c21a0fb6)
 
