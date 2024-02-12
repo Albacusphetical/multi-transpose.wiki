@@ -1,1 +1,1 @@
-Welcome to the multi-transpose wiki!
+[Usage Guide](https://github.com/Albacusphetical/multi-transpose/wiki/Usage-Guide)
