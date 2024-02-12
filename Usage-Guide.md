@@ -1,0 +1,21 @@
+# How to use?
+
+First, set your keybinds, this is up to preference, e.g. I currently prefer to use tab for next transpose but you may find something more comfortable.
+
+Here is a example below which demonstrates how it's used.
+
+**Example:** Bach's Endlessly Modulating Canon
+
+Copy these transposes "-2 -7 -5 -3 -1 1 3" and paste them in. 
+
+You should see -2 as the starting transpose in the app. You may spawn a monitor to see your transposes **over** what you're playing.
+
+**Your starting transpose and playing/actual transpose must match at first!**
+
+**It only presses keys for you and can't track whats your playing/actual transpose!**
+
+
+![Endlessly_Modulating_Canon](https://github.com/Albacusphetical/multi-transpose/assets/137510000/b0ad2e61-a3de-4051-8dd1-fac6c21a0fb6)
+
+
+If you're interested in making multi-transpose sheets, I recommend checking out this converter: https://github.com/ArijanJ/midi-converter
