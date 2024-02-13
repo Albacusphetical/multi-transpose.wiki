@@ -1,6 +1,8 @@
 # How to use?
 
-First, set your keybinds, this is up to preference, e.g. I currently prefer to use tab for next transpose but you may find something more comfortable.
+First, set your keybinds, your transpose up and down keys must match the way you transpose where you play. 
+
+The rest is up to preference, e.g. I might prefer to use tab for next transpose but you may find something more comfortable.
 
 Here is a example below which demonstrates how it's used.
 
