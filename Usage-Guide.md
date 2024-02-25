@@ -24,4 +24,9 @@ This can be disabled by pressing the speaker icon.
 ![Endlessly_Modulating_Canon](https://github.com/Albacusphetical/multi-transpose/assets/137510000/b0ad2e61-a3de-4051-8dd1-fac6c21a0fb6)
 
 
-If you're interested in making multi-transpose sheets, I recommend checking out this converter: https://github.com/ArijanJ/midi-converter
+If you're interested in making multi-transpose sheets, I recommend checking out this converter: 
+
+https://github.com/ArijanJ/midi-converter
+
+You can copy the transposes by using this button in the converter, which you can easily paste in to use or to share when making sheets.
+![image](https://github.com/Albacusphetical/multi-transpose/assets/137510000/6f69debe-961b-45df-85b6-6619508d66b3)
