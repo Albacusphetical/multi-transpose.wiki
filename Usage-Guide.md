@@ -14,7 +14,7 @@ You should see -2 as the starting transpose in the app. You may spawn a monitor 
 
 **Your starting transpose and playing/actual transpose must match at first!**
 
-**It only presses keys for you and can't track whats your playing/actual transpose!**
+**It only presses the transpose up/down keys for you based on the transpose currently set in the app and can't track whats your actual transpose where you are playing!**
 
 Remember, you must have the window you are playing in, in focus, in order to transpose by using keybinds.
 
