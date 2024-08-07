@@ -32,3 +32,10 @@ You can copy the transposes by using this button in the converter, which you can
 
 
 ![image](https://github.com/Albacusphetical/multi-transpose/assets/137510000/6f69debe-961b-45df-85b6-6619508d66b3)
+
+# Scroll via Keybind
+
+After you have set your main keybinds, you can then set your "Scroll" in the Keybinds menu.
+You can set the scroll amount from 0 to 10, this is up to preference and depends on your screen size and other factors.
+
+Always make sure that your mouse points at the sheet when using the keybind! otherwise it won't scroll!
