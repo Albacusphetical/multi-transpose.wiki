@@ -30,8 +30,11 @@ https://github.com/ArijanJ/midi-converter
 
 You can copy the transposes by using this button in the converter, which you can easily paste in to use or to share when making sheets.
 
-
 ![image](https://github.com/Albacusphetical/multi-transpose/assets/137510000/6f69debe-961b-45df-85b6-6619508d66b3)
+
+I have written an in-depth guide about the method and ideas for how multi-transposed sheets could be done: 
+
+https://trello.com/c/haIqe1FQ/1160-a-guide-to-multi-transposing-sheets
 
 # Scroll via Keybind
 
