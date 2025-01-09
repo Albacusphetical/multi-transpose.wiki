@@ -19,7 +19,9 @@ You should see -2 as the starting transpose in the app. You may spawn a monitor 
 Remember, you must have the window you are playing in, in focus, in order to transpose by using keybinds.
 
 Besides the monitor, there is an auditory cue to help you not miss, which is enabled when the next/previous transpose keybind is used while playing. 
-This can be disabled by pressing the speaker icon. See [Reading Technique](https://github.com/Albacusphetical/multi-transpose/wiki/Reading-Technique) if you want to get an idea of how to start learning this.
+This can be disabled by pressing the speaker icon. 
+
+Before playing for the first time, see [Reading Technique](https://github.com/Albacusphetical/multi-transpose/wiki/Reading-Technique) if you want to get an idea of how to start learning this.
 
 ![Endlessly_Modulating_Canon](https://github.com/Albacusphetical/multi-transpose/assets/137510000/b0ad2e61-a3de-4051-8dd1-fac6c21a0fb6)
 
