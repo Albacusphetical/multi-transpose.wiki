@@ -1,5 +1,17 @@
 # How to use?
 
+   <details>
+     <summary>
+       Video Tutorial
+      </summary>
+      <a href="https://www.youtube.com/watch?v=VegFTrWu9vE">https://www.youtube.com/watch?v=VegFTrWu9vE</a>
+      <a href="https://www.youtube.com/watch?v=VegFTrWu9vE">
+         <img src="https://github.com/user-attachments/assets/bddfa50f-66f9-4bff-9fee-008795d75975"></img>
+      </a>
+   </details>
+
+
+
 First, set your keybinds, most importantly, the Transpose Up/Down keybinds must match the same keys used in the music app you use, lots of apps use UpArrow and DownArrow for example to transpose. 
 
 The rest is up to preference, e.g. I might prefer to use Tab for the Next Transpose keybind but you may find something more comfortable.
