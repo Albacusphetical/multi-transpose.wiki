@@ -1,8 +1,8 @@
 # How to use?
 
-First, set your keybinds, your transpose up and down keys must match the way you transpose where you play. 
+First, set your keybinds, most importantly, the Transpose Up/Down keybinds must match the same keys used in the music app you use, lots of apps use UpArrow and DownArrow for example to transpose. 
 
-The rest is up to preference, e.g. I might prefer to use tab for next transpose but you may find something more comfortable.
+The rest is up to preference, e.g. I might prefer to use Tab for the Next Transpose keybind but you may find something more comfortable.
 
 Here is a example below which demonstrates how it's used.
 
@@ -10,15 +10,15 @@ Here is a example below which demonstrates how it's used.
 
 Copy these transposes "-2 -7 -5 -3 -1 1 3" and paste them in. 
 
-You should see -2 as the starting transpose in the app. You may spawn a monitor to see your transposes **over** what you're playing.
+You should see -2 highlighted in green as the starting transpose in the app. Side note, you can spawn a monitor to see your transposes **on top of the music app** where you're playing.
 
-**Your starting transpose and playing/actual transpose must match at first!**
+**The transpose highlighted in green must match the transpose first in your music app before playing!**
 
-**It only presses the transpose up/down keys for you based on the transpose currently set in the app and can't track whats your actual transpose where you are playing!**
+**It works by pressing the Transpose Up/Down keybinds when you press Next/Previous Transpose based on the transpose currently highlighted in the app and does not have access to the transpose in the music app! Again, it's up to you make sure it stays in sync by making sure whats highlighted in multi-transpose is the same as where you play before beginning to play a multi-transposed sheet.**
 
-Remember, you must have the window you are playing in, in focus, in order to transpose by using keybinds.
+Remember, you must have the window you are playing in, in focus, in order to transpose by using keybinds, i.e. your mouse must have clicked on the music app before using the keybinds.
 
-Besides the monitor, there is an auditory cue to help you not miss, which is enabled when the next/previous transpose keybind is used while playing. 
+Thats all you need to remember, other than that, besides the transposes monitor, there is an auditory cue to help you not miss, which is enabled when the next/previous transpose keybind is used while playing. Great to use in the beginning to practice, eventually you won't need it.
 This can be disabled by pressing the speaker icon. 
 
 Before playing for the first time, see [Reading Technique](https://github.com/Albacusphetical/multi-transpose/wiki/Reading-Technique) if you want to get an idea of how to start learning this.
