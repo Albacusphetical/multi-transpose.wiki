@@ -22,7 +22,7 @@ Here is a example below which demonstrates how it's used.
 
 Copy these transposes "-2 -7 -5 -3 -1 1 3" and paste them in. 
 
-You should see -2 highlighted in green as the starting transpose in the app. Side note, you can spawn a monitor to see your transposes **on top of the music app** where you're playing.
+You should see -2 highlighted in green as the starting transpose in the app. Side note, you can spawn a monitor to see your transposes **on top of the music app** where you're playing OR use the Sheet Viewer which has the monitor built-in with the benefit of seeing your image/text sheet on top of where you play with an adjustable see-through background, you can maximize the sheet viewer and still play (Windows/Linux only, MacOs: only not on fullscreen).
 
 **The transpose highlighted in green must match the transpose first in your music app before playing!**
 
@@ -30,7 +30,7 @@ You should see -2 highlighted in green as the starting transpose in the app. Sid
 
 Remember, you must have the window you are playing in, in focus, in order to transpose by using keybinds, i.e. your mouse must have clicked on the music app before using the keybinds.
 
-Thats all you need to remember, other than that, besides the transposes monitor, there is an auditory cue to help you not miss, which is enabled when the next/previous transpose keybind is used while playing. Great to use in the beginning to practice, eventually you won't need it.
+Thats all you need to remember, other than that, besides the transposes monitor and sheet viewer tools, there is an auditory cue to help you not miss, which is enabled when the next/previous transpose keybind is used while playing. Great to use in the beginning to practice, eventually you won't need it.
 This can be disabled by pressing the speaker icon. 
 
 Before playing for the first time, see [Reading Technique](https://github.com/Albacusphetical/multi-transpose/wiki/Reading-Technique) if you want to get an idea of how to start learning this.
