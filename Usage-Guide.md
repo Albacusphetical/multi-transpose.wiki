@@ -22,7 +22,7 @@ Here is a example below which demonstrates how it's used.
 
 Copy these transposes "-2 -7 -5 -3 -1 1 3" and paste them in. 
 
-You should see -2 highlighted in green as the starting transpose in the app. Side note, you can spawn a monitor to see your transposes **on top of the music app** where you're playing OR use the Sheet Viewer which has the monitor built-in with the benefit of seeing your image/text sheet on top of where you play with an adjustable see-through background, you can maximize the sheet viewer and still play (Windows/Linux only, MacOs: only not on fullscreen).
+You should see -2 highlighted in green as the starting transpose in the app. Side note, you can spawn a monitor to see your transposes **on top of the music app** where you're playing OR use the Sheet Viewer which has the monitor built-in with the benefit of seeing your image/text sheet on top of where you play with an adjustable see-through and click-throughable background. You can also maximize the Sheet Viewer and still play (Windows/Linux only, MacOs: only not on fullscreen).
 
 **The transpose highlighted in green must match the transpose first in your music app before playing!**
 
